@@ -70,13 +70,10 @@ Grafana is used to visualize system performance and logs.
 ### Access:
 
 ```
-http://54.159.0.158:3000
+http://<EC2_PUBLIC_IP>:3000
 ```
 
-### Default Login:
-
-* Username: admin
-* Password: admin
+> 🔐 Grafana starts with a default `admin` account. Set a strong password via `GF_SECURITY_ADMIN_PASSWORD` in `docker-compose.yml` (or change it on first login) and restrict port 3000 in the security group to your own IP.
 
 ### Dashboard Features:
 
@@ -157,15 +154,3 @@ This project successfully demonstrates:
 * Centralized logging using Loki
 
 It reflects a complete DevOps workflow from infrastructure setup to monitoring and automation.
-
----
-
-## 📌 Submission
-
-GitHub Repository Link:
-
-```
-(https://github.com/auladwd/devops-monitoring-project)
-```
-
----
